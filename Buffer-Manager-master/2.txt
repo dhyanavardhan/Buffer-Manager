@@ -1,0 +1,81 @@
+[test_2.c-Creating and Dummy Pages and reading them in random order-L179-17:04:59] OK: expected <Page-8> and was <Page-8>: check read page dummy page content
+[test_2.c-Creating and Dummy Pages and reading them in random order-L179-17:04:59] OK: expected <Page-5> and was <Page-5>: check read page dummy page content
+[test_2.c-Creating and Dummy Pages and reading them in random order-L179-17:04:59] OK: expected <Page-1> and was <Page-1>: check read page dummy page content
+[test_2.c-Creating and Dummy Pages and reading them in random order-L179-17:04:59] OK: expected <Page-1> and was <Page-1>: check read page dummy page content
+[test_2.c-Creating and Dummy Pages and reading them in random order-L179-17:04:59] OK: expected <Page-2> and was <Page-2>: check read page dummy page content
+[test_2.c-Creating and Dummy Pages and reading them in random order-L179-17:04:59] OK: expected <Page-7> and was <Page-7>: check read page dummy page content
+[test_2.c-Creating and Dummy Pages and reading them in random order-L179-17:04:59] OK: expected <Page-1> and was <Page-1>: check read page dummy page content
+[test_2.c-Creating and Dummy Pages and reading them in random order-L179-17:04:59] OK: expected <Page-2> and was <Page-2>: check read page dummy page content
+[test_2.c-Creating and Dummy Pages and reading them in random order-L179-17:04:59] OK: expected <Page-0> and was <Page-0>: check read page dummy page content
+[test_2.c-Creating and Dummy Pages and reading them in random order-L179-17:04:59] OK: expected <Page-7> and was <Page-7>: check read page dummy page content
+[test_2.c-Creating and Dummy Pages and reading them in random order-L147-17:04:59] OK: finished test
+
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-0> and was <Page-0>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-1> and was <Page-1>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-2> and was <Page-2>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-3> and was <Page-3>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-4> and was <Page-4>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-5> and was <Page-5>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-6> and was <Page-6>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-7> and was <Page-7>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-8> and was <Page-8>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-9> and was <Page-9>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-0> and was <Page-0>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-1> and was <Page-1>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-2> and was <Page-2>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-3> and was <Page-3>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-4> and was <Page-4>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-5> and was <Page-5>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-6> and was <Page-6>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-7> and was <Page-7>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-8> and was <Page-8>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L219-17:04:59] OK: expected <Page-9> and was <Page-9>: reading back dummy page content
+[test_2.c-Creating and Reading Back Dummy Pages-L203-17:04:59] OK: finished test
+
+[test_2.c-Reading a page-L256-17:04:59] OK: finished test
+
+[test_2.c-Testing FIFO page replacement-L292-17:04:59] OK: expected <[0 0],[-1 0],[-1 0]> and was <[0 0],[-1 0],[-1 0]>: check pool content
+[test_2.c-Testing FIFO page replacement-L292-17:04:59] OK: expected <[0 0],[1 0],[-1 0]> and was <[0 0],[1 0],[-1 0]>: check pool content
+[test_2.c-Testing FIFO page replacement-L292-17:04:59] OK: expected <[0 0],[1 0],[2 0]> and was <[0 0],[1 0],[2 0]>: check pool content
+[test_2.c-Testing FIFO page replacement-L292-17:04:59] OK: expected <[3 0],[1 0],[2 0]> and was <[3 0],[1 0],[2 0]>: check pool content
+[test_2.c-Testing FIFO page replacement-L292-17:04:59] OK: expected <[3 0],[4 0],[2 0]> and was <[3 0],[4 0],[2 0]>: check pool content
+[test_2.c-Testing FIFO page replacement-L298-17:04:59] OK: expected <[3 0],[4 1],[2 0]> and was <[3 0],[4 1],[2 0]>: pool content after pin page
+[test_2.c-Testing FIFO page replacement-L306-17:04:59] OK: expected <[3 0],[4 1],[5x0]> and was <[3 0],[4 1],[5x0]>: check pool content
+[test_2.c-Testing FIFO page replacement-L306-17:04:59] OK: expected <[6x0],[4 1],[5x0]> and was <[6x0],[4 1],[5x0]>: check pool content
+[test_2.c-Testing FIFO page replacement-L306-17:04:59] OK: expected <[6x0],[4 1],[0x0]> and was <[6x0],[4 1],[0x0]>: check pool content
+[test_2.c-Testing FIFO page replacement-L312-17:04:59] OK: expected <[6 0],[4 1],[0 0]> and was <[6 0],[4 1],[0 0]>: pool content after flush
+[test_2.c-Testing FIFO page replacement-L315-17:04:59] OK: expected <3> and was <3>: check number of write I/Os
+[test_2.c-Testing FIFO page replacement-L316-17:04:59] OK: expected <8> and was <8>: check number of read I/Os
+[test_2.c-Testing FIFO page replacement-L325-17:04:59] OK: finished test
+
+[test_2.c-Testing LRU page replacement-L370-17:04:59] OK: expected <[0 0],[-1 0],[-1 0],[-1 0],[-1 0]> and was <[0 0],[-1 0],[-1 0],[-1 0],[-1 0]>: check pool content reading in pages
+[test_2.c-Testing LRU page replacement-L370-17:04:59] OK: expected <[0 0],[1 0],[-1 0],[-1 0],[-1 0]> and was <[0 0],[1 0],[-1 0],[-1 0],[-1 0]>: check pool content reading in pages
+[test_2.c-Testing LRU page replacement-L370-17:04:59] OK: expected <[0 0],[1 0],[2 0],[-1 0],[-1 0]> and was <[0 0],[1 0],[2 0],[-1 0],[-1 0]>: check pool content reading in pages
+[test_2.c-Testing LRU page replacement-L370-17:04:59] OK: expected <[0 0],[1 0],[2 0],[3 0],[-1 0]> and was <[0 0],[1 0],[2 0],[3 0],[-1 0]>: check pool content reading in pages
+[test_2.c-Testing LRU page replacement-L370-17:04:59] OK: expected <[0 0],[1 0],[2 0],[3 0],[4 0]> and was <[0 0],[1 0],[2 0],[3 0],[4 0]>: check pool content reading in pages
+[test_2.c-Testing LRU page replacement-L378-17:04:59] OK: expected <[0 0],[1 0],[2 0],[3 0],[4 0]> and was <[0 0],[1 0],[2 0],[3 0],[4 0]>: check pool content using pages
+[test_2.c-Testing LRU page replacement-L378-17:04:59] OK: expected <[0 0],[1 0],[2 0],[3 0],[4 0]> and was <[0 0],[1 0],[2 0],[3 0],[4 0]>: check pool content using pages
+[test_2.c-Testing LRU page replacement-L378-17:04:59] OK: expected <[0 0],[1 0],[2 0],[3 0],[4 0]> and was <[0 0],[1 0],[2 0],[3 0],[4 0]>: check pool content using pages
+[test_2.c-Testing LRU page replacement-L378-17:04:59] OK: expected <[0 0],[1 0],[2 0],[3 0],[4 0]> and was <[0 0],[1 0],[2 0],[3 0],[4 0]>: check pool content using pages
+[test_2.c-Testing LRU page replacement-L378-17:04:59] OK: expected <[0 0],[1 0],[2 0],[3 0],[4 0]> and was <[0 0],[1 0],[2 0],[3 0],[4 0]>: check pool content using pages
+[test_2.c-Testing LRU page replacement-L386-17:04:59] OK: expected <[0 0],[1 0],[2 0],[5 0],[4 0]> and was <[0 0],[1 0],[2 0],[5 0],[4 0]>: check pool content using pages
+[test_2.c-Testing LRU page replacement-L386-17:04:59] OK: expected <[0 0],[1 0],[2 0],[5 0],[6 0]> and was <[0 0],[1 0],[2 0],[5 0],[6 0]>: check pool content using pages
+[test_2.c-Testing LRU page replacement-L386-17:04:59] OK: expected <[7 0],[1 0],[2 0],[5 0],[6 0]> and was <[7 0],[1 0],[2 0],[5 0],[6 0]>: check pool content using pages
+[test_2.c-Testing LRU page replacement-L386-17:04:59] OK: expected <[7 0],[1 0],[8 0],[5 0],[6 0]> and was <[7 0],[1 0],[8 0],[5 0],[6 0]>: check pool content using pages
+[test_2.c-Testing LRU page replacement-L386-17:04:59] OK: expected <[7 0],[9 0],[8 0],[5 0],[6 0]> and was <[7 0],[9 0],[8 0],[5 0],[6 0]>: check pool content using pages
+[test_2.c-Testing LRU page replacement-L390-17:04:59] OK: expected <0> and was <0>: check number of write I/Os
+[test_2.c-Testing LRU page replacement-L391-17:04:59] OK: expected <10> and was <10>: check number of read I/Os
+[test_2.c-Testing LRU page replacement-L398-17:04:59] OK: finished test
+
+[test_2.c-Testing CLOCK page replacement-L478-17:04:59] OK: expected <[0 0],[-1 0],[-1 0]> and was <[0 0],[-1 0],[-1 0]>: check pool content
+[test_2.c-Testing CLOCK page replacement-L478-17:04:59] OK: expected <[0 0],[1 0],[-1 0]> and was <[0 0],[1 0],[-1 0]>: check pool content
+[test_2.c-Testing CLOCK page replacement-L478-17:04:59] OK: expected <[0 0],[1 0],[2 0]> and was <[0 0],[1 0],[2 0]>: check pool content
+[test_2.c-Testing CLOCK page replacement-L478-17:04:59] OK: expected <[0 0],[1 0],[2 0]> and was <[0 0],[1 0],[2 0]>: check pool content
+[test_2.c-Testing CLOCK page replacement-L478-17:04:59] OK: expected <[3 0],[1 0],[2 0]> and was <[3 0],[1 0],[2 0]>: check pool content
+[test_2.c-Testing CLOCK page replacement-L484-17:04:59] OK: expected <[3 0],[4 1],[2 0]> and was <[3 0],[4 1],[2 0]>: pool content after pin page
+[test_2.c-Testing CLOCK page replacement-L492-17:04:59] OK: expected <[3 0],[4 1],[5x0]> and was <[3 0],[4 1],[5x0]>: check pool content
+[test_2.c-Testing CLOCK page replacement-L492-17:04:59] OK: expected <[6x0],[4 1],[5x0]> and was <[6x0],[4 1],[5x0]>: check pool content
+[test_2.c-Testing CLOCK page replacement-L501-17:04:59] OK: expected <2> and was <2>: check number of write I/Os
+[test_2.c-Testing CLOCK page replacement-L502-17:04:59] OK: expected <7> and was <7>: check number of read I/Os
+[test_2.c-Testing CLOCK page replacement-L509-17:04:59] OK: finished test
+
